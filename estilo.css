@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zar-Pass</title>
+    <link rel="stylesheet" href="css/estilo2.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo Zar-Pass">
+        
+        <input type="search" name="search" id="search" placeholder="Buscar"><!--cuadro de busqueda-->
+    </header>
+    <nav>
+      <a href="index.html"><b>Inicio</b></a>
+      <a href="index2.html"><b>Adoptar</b></a>
+      <a href="index3.html"><b>Saber más</b></a>
+    </nav>
+    <main>
+        <section class="formulario">
+            <form action="archivo.php" method="post">
+                <p><strong>Petición para adopción</strong></p>
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" name="nombre" required maxlength="40" placeholder="Nombre y apellido"><br><br>
+                <label for="direccion">Dirección</label>
+                <input id="direccion" type="text" name="direccion" required maxlength="50" placeholder="Escriba aqui la dirreccion de su hogar"><br><br>
+                <label for="gato">Gato a adoptar</label>
+                <input id="gato" type="text" name="gato" required maxlength="7" placeholder="Nombre del minino mostrado en la página"><br><br>
+                <label for="mensaje">Mensaje:</label><!--Mensajes largos con varios renglones-->
+                <textarea name="mensaje" id="mensaje" rows="3" placeholder="¿porqué quiere adoptar?"></textarea><br><br>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-boton">
+        <a href=""><strong>Ir al comienzo</strong></a>
+        </div>
+        <img src="img/redes.png" alt="redes sociales dibujo mio png" width="622" height="80">
+        <p><small>Al usar este sitio aceptas nuestros términos de uso y nuestra política de privacidad.<br>Zar-Pass® es una marca registrada de la Fundación Adopta un gatito, una organización sin ánimo de lucro. </small></p>
+        <img src="img/logo.png" alt="logo">
+    </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zar-Pass</title>
+    <link rel="stylesheet" href="css/estilo3.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo Zar-Pass">
+        <input type="search" name="search" id="search" placeholder="Buscar"><!--cuadro de busqueda-->
+    </header>
+    <nav>
+      <a href="index.html"><b>Inicio</b></a>
+      <a href="index2.html"><b>Adoptar</b></a>
+      <a href="index3.html"><b>Saber más</b></a>
+    </nav>
+    <main>
+        <section class="table-container">
+                    <table>
+                        <caption>Patrones Tabby</caption>
+                        <thead class="table-header">
+                            <tr>
+                                <th>Patrón</th>
+                                <th>Nombre</th>
+                                <th>Descripción</th>
+                                <th>Adoptables</th>
+                            </tr>
+                            <tbody>
+                                <tr>
+                                    <td><img src="img/tabby1.png" alt="tabby1 Spotted" width="290"></td>
+                                    <td>Blotched</td>
+                                    <td>se caracteriza por amplias rayas oscuras que forman patrones espirales, remolinos o manchas grandes en los costados del gato, asemejando mármol.</td>
+                                    <td>Mia</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/tabby2.png" alt="tabby2" width="290"></td>
+                                    <td>Spotted</td>
+                                    <td>Se caracteriza por  manchas redondas como los de los leopardos, pueden ser círculos perfectos o a modo de mancha con marco redondo. </td>
+                                    <td>Harry</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/tabby3.png" alt="tabby3" width="290"></td>
+                                    <td>Meckerel</td>
+                                    <td>caracterizado por finas rayas verticales y paralelas que recorren el cuerpo del gato, simulando el esqueleto de un pez. </td>
+                                    <td>Whisky</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/tabby4.png" alt="tabby4" width="290"></td>
+                                    <td>Ticked</td>
+                                    <td>(o atigrado jaspeado/marcado) A diferencia de los gatos atigrados convencionales, el ticked tabby no presenta rayas ni manchas definidas en el cuerpo.</td>
+                                    <td>Jonny</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/tabby5.png" alt="tabby5" width="290"></td>
+                                    <td>Peluditos</td>
+                                    <td>Los patrones de rayas no son razas son pelajes, por lo tanto, lo pueden portar los gatos con pelo corto como con pelo abundante.</td>
+                                    <td>Pelutza</td>
+                                </tr>
+                                
+                            </tbody>
+                        </thead>
+                    </table>
+        </section>
+    </main>
+    <footer>
+        <section class="footer-boton">
+        <a href=""><strong>Ir al comienzo</strong></a>
+        </section>
+        <img src="img/redes.png" alt="redes sociales dibujo mio png" width="622" height="80">
+        <p><small>Al usar este sitio aceptas nuestros términos de uso y nuestra política de privacidad.<br>Zar-Pass® es una marca registrada de la Fundación Adopta un gatito, una organización sin ánimo de lucro. </small></p>
+        <img src="img/logo.png" alt="logo">
+    </footer>
+</body>
+</html>
